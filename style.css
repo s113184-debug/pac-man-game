@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: 'Press Start 2P', cursive; /* A retro-style font */
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    color: #FFFF00; /* Yellow */
+    text-shadow: 2px 2px 4px #ff00de;
+}
+
+.game-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+canvas {
+    background-color: #000;
+    border: 2px solid #0000FF; /* Blue border */
+}
+
+.info {
+    text-align: left;
+}
+
+#lives {
+    display: flex;
+    gap: 5px;
+}
+
+.life {
+    width: 20px;
+    height: 20px;
+    background-color: #FFFF00;
+    border-radius: 50%;
+}
